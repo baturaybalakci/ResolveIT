@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "description": "Cannot connect to company VPN",
+        "employee": "Baturay Balakci",
+        "department": "Sales",
+        "priority": "high",
+        "status": "in_progress",
+        "assignee": "Kuzey Emejan",
+        "createdAt": "2026-12-30T10:00:00"
+    },
+    {
+        "id": 2,
+        "description": "Office printer does not respond",
+        "employee": "Berkin Tan Temel",
+        "department": "Finance",
+        "priority": "low",
+        "status": "assigned",
+        "assignee": "Kuzey Emejan",
+        "createdAt": "2026-12-30T11:00:00"
+    },
+    {
+        "id": 3,
+        "description": "Cannot access shared folders",
+        "employee": "Mitat Varlı",
+        "department": "Finance",
+        "priority": "high",
+        "status": "assigned",
+        "assignee": "Muhammed Bevadikci",
+        "createdAt": "2026-12-30T08:57:27.933Z"
+    },
+    {
+        "id": 4,
+        "description": "Cant use company domain",
+        "employee": "Sevinç Yılmaz",
+        "department": "Agriculture",
+        "priority": "low",
+        "status": "assigned",
+        "assignee": "Egemen Turkmen",
+        "createdAt": "2026-12-30T08:59:32.855Z"
+    }
+]
